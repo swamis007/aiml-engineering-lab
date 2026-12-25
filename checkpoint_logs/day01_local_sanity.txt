@@ -1,0 +1,1 @@
+{'python': '3.13.18', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'cpu_count': 8}
