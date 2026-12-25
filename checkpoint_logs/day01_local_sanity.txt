@@ -1,1 +1,8 @@
 {'python': '3.13.18', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'cpu_count': 8}
+
+{Python: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+Platform: Linux-6.6.159+-x86_64-with-glibc2.39
+CPUs: 2
+Disk free (GB): 115.55
+GPU: none attached
+Wrote: /content/env_sanity.txt | Exists: True}
